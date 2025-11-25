@@ -1,0 +1,72 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+__pycache__/
+*.pyc
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de importación (opcional, dependiendo si quieres subirlos)
+*.json
+!package.json
+!tsconfig.json
+
+# Archivos de migración (OPCIONAL - ver nota abajo)
+# **/migrations/*.py
+# !**/migrations/__init__.py
+
+# Media y estáticos
+/static/
+/media/
+
+# Logs
+*.log
+logs/
+
+# Otros
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
